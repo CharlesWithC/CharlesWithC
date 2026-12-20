@@ -16,7 +16,7 @@
 - Customer-facing SWE is dead. Backend/Infra mostly explored. Embedded/Chips are very cool.
 - Side projects
   - Rust is one of the only sane programming languages. [secmon](https://github.com/CharlesWithC/secmon) is an experiment and demonstration.
-  - Likely learning wgpu because I’m bored.
+  - Learning computer graphics, e.g. [rustified tinyrenderer](https://github.com/charlws/tinyrenderer).
 - Not actively working on any major projects
   - Admin and Team Captain at University of Toronto Rocket League Club.
   - Development Team Member at [Minor League Esports](https://github.com/Minor-League-Esports).
